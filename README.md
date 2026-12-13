@@ -2,6 +2,16 @@
 
 Open **SHIBUYA TWILIGHT.html** in a WebGL 2 browser. The file contains the game, Three.js, shaders and all rendering and audio code. It plays offline. Rotate a phone to landscape and tap **Start Run** to enable sound. The fullscreen control is on the title screen.
 
+## Gameplay
+
+[Download the 22-second gameplay preview with sound (MP4, 22.7 MB)](https://github.com/kurowii-hub/shibuya-twilight/releases/download/v1.0.0-debug/SHIBUYA-TWILIGHT-preview.mp4)
+
+![Jumping toward a trail of golden notes on a neon-lit street, with the virtual stick and action buttons visible](docs/screenshots/melody-run.png)
+
+| Train crossing | Photo mode |
+| --- | --- |
+| ![Approaching the crossing as a train passes behind the striped gates](docs/screenshots/train-crossing.png) | ![The heroine making a peace sign with the zoom and blur controls visible](docs/screenshots/photo-mode.png) |
+
 ## The last train
 
 You have 60 seconds to collect at least 12 golden notes and 3 pink blossoms, then reach the striped crossing 84 metres away. Jump to reach high pickups. The timer stops during rhythm challenges and photo mode. Each successful rhythm tap adds one second. The crossing arms lower during the last five seconds.
