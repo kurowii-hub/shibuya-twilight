@@ -1,0 +1,85 @@
+{
+  "finish": true,
+  "info": {
+    "renderer": "Adreno (TM) 506",
+    "view": [
+      732,
+      356,
+      2.625
+    ]
+  },
+  "result": [
+    {
+      "n": 1,
+      "fps": 55.1,
+      "p95": 33,
+      "calls": 107,
+      "tris": 67040,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 2,
+      "fps": 58.5,
+      "p95": 17,
+      "calls": 102,
+      "tris": 70114,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 3,
+      "fps": 60,
+      "p95": 17,
+      "calls": 101,
+      "tris": 66720,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 4,
+      "fps": 60,
+      "p95": 17,
+      "calls": 113,
+      "tris": 69023,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 5,
+      "fps": 60,
+      "p95": 17,
+      "calls": 110,
+      "tris": 74282,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 6,
+      "fps": 60,
+      "p95": 17,
+      "calls": 106,
+      "tris": 67280,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 7,
+      "fps": 59.5,
+      "p95": 17,
+      "calls": 87,
+      "tris": 58953,
+      "width": 778,
+      "height": 378
+    },
+    {
+      "n": 8,
+      "fps": 60,
+      "p95": 17,
+      "calls": 71,
+      "tris": 53517,
+      "width": 778,
+      "height": 378
+    }
+  ]
+}

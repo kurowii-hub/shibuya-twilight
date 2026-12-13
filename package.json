@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@capacitor/android": "^6.2.4",
+    "@capacitor/cli": "^6.2.4",
+    "@capacitor/core": "^6.2.4",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0",
+    "three": "^0.187.0"
+  },
+  "name": "shibuya-twilight",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "android": "npm run build && cap sync android",
+    "test": "node scripts/build.mjs --qa && node qa/test.mjs"
+  }
+}

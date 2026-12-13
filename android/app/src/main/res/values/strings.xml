@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SHIBUYA TWILIGHT</string>
+    <string name="title_activity_main">SHIBUYA TWILIGHT</string>
+    <string name="package_name">com.twilight.shibuya</string>
+    <string name="custom_url_scheme">com.twilight.shibuya</string>
+</resources>

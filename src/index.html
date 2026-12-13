@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#211636">
+<title>SHIBUYA TWILIGHT</title>
+<link rel="icon" href="data:,">
+<style>/*STYLES*/</style>
+<!--LICENSE-->
+</head>
+<body data-mode="home">
+<canvas id="game" aria-label="Shibuya Twilight 3D street"></canvas>
+<div id="shade"></div>
+<main id="ui">
+<section id="home">
+ <div class="intro">
+  <div class="kicker"><i data-icon="wave"></i><span>渋谷トワイライト</span><b></b><em></em></div>
+  <h1 aria-label="SHIBUYA TWILIGHT" id="brand"></h1>
+  <div class="flex startrow">
+   <button id="start" class="primary"><i data-icon="play"></i>START RUN<i data-icon="fast"></i></button>
+   <button id="wardrobe" class="tile" aria-label="Outfits" data-icon="shirt"></button>
+   <button id="help" class="tile" aria-label="How to play" data-icon="book"></button>
+  </div>
+ </div>
+ <div id="track"><div class="meter"><b></b><b></b><b></b><b></b><b></b></div> Golden Hour <span>128 BPM</span></div>
+</section>
+<div id="top" class="flex">
+ <button class="circle" id="reverse" aria-label="Look back" data-icon="turn"></button>
+ <button class="circle" id="sound" aria-label="Toggle sound" data-icon="sound"></button>
+ <button class="circle" id="fullscreen" aria-label="Fullscreen" data-icon="full"></button>
+ <button class="circle" id="pause" aria-label="Pause" data-icon="pause"></button>
+</div>
+<section id="run">
+ <div class="flex" id="status">
+  <div class="counter"><i class="gold" data-icon="note"></i><strong id="notes">0</strong><small>/ 12</small></div>
+  <div class="counter"><i class="rose" data-icon="flower"></i><strong id="flowers">0</strong><small>/ 3</small></div>
+ </div>
+ <div id="timer"><div><i data-icon="clock"></i><strong id="time">01:00</strong><span id="dist">84 m</span></div><div class="bar"><b id="progress"></b></div></div>
+ <div id="hint"></div>
+ <div id="stick"><span></span><div id="knob"></div></div>
+ <div id="actions">
+  <button id="photo" class="action" aria-label="Photo mode" data-icon="camera"></button>
+  <button id="dash" class="action" aria-label="Dash"><i data-icon="dash"></i><b>DASH</b></button>
+  <button id="jump" class="action" aria-label="Jump"><i data-icon="jump"></i><b>JUMP</b></button>
+ </div>
+ <button class="primary" id="interact"><i data-icon="wave"></i>PLAY BEAT</button>
+ <div id="combo"></div>
+</section>
+<section id="rhythm">
+ <div class="rhythmcard">
+  <div class="kicker" id="venue"></div><h2 id="judgement">Get ready!</h2>
+  <div id="lane"><b></b><i id="target"></i><div id="beats"></div></div>
+  <p>Tap as the notes cross the ring</p>
+  <div class="flex"><strong id="streak"></strong><button id="tap" class="primary"><i data-icon="note"></i>TAP</button></div>
+ </div>
+</section>
+<section id="cameraView">
+ <div class="flex left"><button class="circle" id="back" aria-label="Return" data-icon="back"></button><b>PHOTO MODE</b></div>
+ <div class="flex right"><button class="circle" id="clean" aria-label="Hide controls" data-icon="eye"></button><button class="circle" id="snap" aria-label="Save photo" data-icon="camera"></button></div>
+ <div class="photoTools flex">
+  <button id="pose" class="tile">Pose</button>
+  <button id="color" class="tile" aria-label="Change outfit" data-icon="shirt"></button>
+  <label>Zoom<input type="range" id="zoom" min="1.55" max="5.5" step=".01" value="3.05"></label>
+  <label>Blur<input type="range" id="blur" min="0" max="3" value="1.5" step=".05"></label>
+ </div>
+ <div id="photoHint">Drag to orbit</div>
+</section>
+<section id="overlay"><article></article></section>
+<div id="toast"></div>
+</main>
+<div id="load">Tuning up…</div>
+<div id="rotate"><i data-icon="rotate"></i>Rotate to landscape</div>
+<script>/*GAME*/</script>
+</body></html>

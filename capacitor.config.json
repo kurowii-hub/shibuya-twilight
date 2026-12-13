@@ -1,0 +1,7 @@
+{
+  "appId": "com.twilight.shibuya",
+  "appName": "SHIBUYA TWILIGHT",
+  "webDir": "dist",
+  "backgroundColor": "#20183d",
+  "android": { "allowMixedContent": false }
+}
